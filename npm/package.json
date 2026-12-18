@@ -1,11 +1,12 @@
 {
-  "name": "industriagents-profinet-mcp",
+  "name": "profinet-mcp-server",
   "version": "0.3.0",
   "description": "Independent PROFINET MCP server; versioned Python wheel launcher (requires uv).",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "profinet-mcp": "bin/cli.mjs"
+    "profinet-mcp": "bin/cli.mjs",
+    "profinet-mcp-server": "bin/cli.mjs"
   },
   "files": [
     "bin/",

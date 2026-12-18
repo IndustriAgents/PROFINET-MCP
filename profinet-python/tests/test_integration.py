@@ -97,7 +97,7 @@ async def test_every_tool_against_the_mock(tmp_path: Path, mock_process: MockPro
             DEVICE_MAP_FILE=str(device_map),
         ) as (session, init):
             assert init.serverInfo.name == "PROFINET MCP Server"
-            assert init.serverInfo.version == version("industriagents-profinet-mcp")
+            assert init.serverInfo.version == version("profinet-mcp-server")
 
             tools = (await session.list_tools()).tools
             assert len(tools) == 11
@@ -299,7 +299,7 @@ def test_stdout_carries_only_json_rpc(tmp_path: Path, mock_process: MockProcess,
             "initialize",
             {"protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "pytest", "version": "0"}},
         )
-        assert init["result"]["serverInfo"]["version"] == version("industriagents-profinet-mcp")
+        assert init["result"]["serverInfo"]["version"] == version("profinet-mcp-server")
         server.send({"jsonrpc": "2.0", "method": "notifications/initialized"})
         assert len(server.request(2, "tools/list")["result"]["tools"]) == 11
         for offset, (name, arguments) in enumerate(calls, start=3):

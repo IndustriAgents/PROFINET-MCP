@@ -153,13 +153,14 @@ Live network support includes DCP discovery and explicitly gated unicast DCP Set
 ## Packages
 
 ```sh
-uvx --from industriagents-profinet-mcp==0.3.0 profinet-mcp
-npx -y industriagents-profinet-mcp@0.3.0
+uvx profinet-mcp-server
+npx -y profinet-mcp-server
 ```
 
-The distribution is deliberately prefixed: several generic protocol names on
-PyPI belong to other projects. Python import names and command names remain
-`profinet_mcp` and `profinet-mcp`. npm requires Node 20+ and uv; uv provisions a
+The distribution is `profinet-mcp-server`, named like OPC UA's `opcua-mcp-server`.
+0.3.0 and earlier were published as `industriagents-profinet-mcp`.
+The Python import name remains `profinet_mcp`, and both `profinet-mcp` and `profinet-mcp-server`
+start the server. npm requires Node 20+ and uv; uv provisions a
 compatible Python on first run. npm bundles a version-checked wheel and passes
 stdio, signals, environment and CLI arguments through to it. Network access is
 needed on first use to resolve Python dependencies. Native drivers/permissions

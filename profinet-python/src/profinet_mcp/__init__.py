@@ -3,7 +3,7 @@
 from importlib.metadata import PackageNotFoundError, version
 
 try:
-    __version__ = version("industriagents-profinet-mcp")
+    __version__ = version("profinet-mcp-server")
 except PackageNotFoundError:  # pragma: no cover - running from a source tree without installing
     __version__ = "0.3.0"
 
