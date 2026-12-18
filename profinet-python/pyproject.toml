@@ -1,5 +1,5 @@
 [project]
-name = "industriagents-profinet-mcp"
+name = "profinet-mcp-server"
 version = "0.3.0"
 description = "MCP server for PROFINET IO: DCP discovery, GSDML parsing, and a full tool set against a mock IO device."
 readme = "README.md"
@@ -25,6 +25,7 @@ Issues = "https://github.com/IndustriAgents/PROFINET-MCP/issues"
 
 [project.scripts]
 profinet-mcp = "profinet_mcp.cli:main"
+profinet-mcp-server = "profinet_mcp.cli:main"
 
 [dependency-groups]
 dev = [

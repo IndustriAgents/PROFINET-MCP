@@ -130,8 +130,9 @@ submodule, so the same tree appears there under that name.
 
 ## Install
 
-> **0.3.0 package and tool migration:** Install `industriagents-profinet-mcp`
-> from npm (requires uv) or PyPI; the command remains `profinet-mcp`.
+> **0.3.0 package and tool migration:** Install `profinet-mcp-server`
+> from npm (requires uv) or PyPI (0.3.0 was published as
+> `industriagents-profinet-mcp`); the command remains `profinet-mcp`.
 > The advertised catalog now contains **11 tools**. Older tool names in
 > the examples below remain compatibility calls. See the
 > [architecture and canonical tool guide](docs/architecture.md)
